@@ -62,4 +62,4 @@ The repo includes [read-only Model Context Protocol (MCP) servers](https://githu
 - **[8 Bits Wiser](https://8bitswiser.com/)** · Founder & Lead Consultant · August 2022 – Present
 - **[Fidelity Investments](https://www.fidelity.com/)**
   - Principal Data Scientist · November 2021 – November 2023
-  - Senior Data Scientist · June 2019 – November 2021
+  - Data Scientist / Senior Data Scientist · June 2019 – November 2021

@@ -10,9 +10,18 @@ I built a Python CLI to keep my tools and instructions in sync across Claude Cod
 
 The repo includes [read-only Model Context Protocol (MCP) servers](https://github.com/iamdatamatt/agent-tooling/tree/main/servers) I use to query Google Analytics, Google Search Console, and Bing Webmaster Tools from my agents.
 
+## [SIP.ONE.FIVE MCP](https://github.com/iamdatamatt/siponefive-mcp)
+
+I'm trying to visit every independent coffee shop in Nashville. I order a cold brew and a cortado, score each out of ten, and share my [rankings and visit history](https://siponefive.com/). I built a pipeline that finds new shops, checks for closures, and keeps the map up to date.
+
+> I'm at the Ryman. Where's the closest cortado, and is there a better one within a mile?
+
+To help AI assistants answer questions like that, I added an MCP server to the Cloudflare Worker that runs the site. Its four read-only tools let an assistant compare scores and distances and link back to the visits behind each rating.
+
+[Connect your assistant](https://siponefive.com/mcp) · [Try the Node.js demo](https://github.com/iamdatamatt/siponefive-mcp#run-the-demo)
+
 ## Other things I've built
 
-- **[SIP.ONE.FIVE](https://siponefive.com/)** — I'm trying to visit and rate every independent coffee shop in Nashville. I built a pipeline that finds new shops, checks for closures, and keeps hours and locations up to date. I share my ratings on a public map and use an AI agent to keep the Google Maps list in sync.
 - **[8 Bits Wiser](https://8bitswiser.com/)** — I help businesses make better use of their data. I've built Power BI dashboards for a national transportation company and automated daily analytics and search reporting across three healthcare websites.
 - **[Sideline Sprint](https://github.com/iamdatamatt/iamdatamatt/tree/main/projects)** — I co-founded a daily sports newsletter that grew to over 12,000 subscribers. I built the website, email templates, databases, and referral program.
 - **Spotify playlist sync** — I built a Cloudflare Worker that sorts my Liked Songs into genre playlists every day. It checks that it has my full library before updating any playlists.
